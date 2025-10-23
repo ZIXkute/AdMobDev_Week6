@@ -1,0 +1,23 @@
+# Dependencies
+node_modules/
+
+# Expo / React Native
+.expo/
+.expo-shared/
+web-build/
+dist/
+build/
+android/app/build/
+ios/build/
+ios/Pods/
+
+# Environment
+.env
+.env.local
+.env.production
+.env.development
+
+# System / IDE
+.DS_Store
+.vscode/
+.idea/
